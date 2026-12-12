@@ -1,6 +1,13 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:peakk/home.dart';
 import 'package:peakk/login.dart';
+import 'package:peakk/tourism/hotel_screen.dart';
+import 'package:peakk/tourism/manage_offers.dart';
+import 'package:peakk/tourism/package_availability_screen.dart';
+import 'package:peakk/tourism/profilemanagement.dart';
+import 'package:peakk/tourism/tour_package_screen.dart';
+import 'package:peakk/tourism/view_booking.dart';
+import 'package:peakk/tourism/view_customer_review_and_ratings.dart';
 import 'package:peakk/user/book_tour_packages.dart';
 import 'package:peakk/user/home_page.dart';
 import 'package:peakk/user/login.dart';
@@ -42,7 +49,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: NearbyAttractions()
+      home:ManageOffersScreen()
     );
   }
 }
